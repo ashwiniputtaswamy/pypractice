@@ -23,3 +23,12 @@ def vowel_count(text):
             
 text = input("enter string: ")
 print(vowel_count(text))
+
+# vowel count program which is easy one
+s = "Artificial Intelligence"
+s=s.lower()
+count = 0
+for i in s:
+    if i in "aeiou":
+        count = count + 1
+print(count)
